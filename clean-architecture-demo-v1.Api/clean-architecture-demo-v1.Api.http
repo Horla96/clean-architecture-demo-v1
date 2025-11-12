@@ -1,0 +1,6 @@
+@clean_architecture_demo_v1.Api_HostAddress = http://localhost:5255
+
+GET {{clean_architecture_demo_v1.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
